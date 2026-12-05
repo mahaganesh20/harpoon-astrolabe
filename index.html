@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G1224 - Harpoon Astrolabe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <header>
+      <div>
+        <h1>⚓ HARPOON ASTROLABE</h1>
+        <p>Triangulate the stars before dawn</p>
+      </div>
+      <div class="level-box">
+        <span id="level">LEVEL 1</span>
+        <span id="difficulty">EASY</span>
+      </div>
+    </header>
+
+    <section class="hud">
+      <div>⭐ Stars: <span id="stars">0</span></div>
+      <div>❤️ Lives: <span id="lives">3</span></div>
+      <div>⏳ Dawn: <span id="timer">90</span>s</div>
+      <div>🏆 Score: <span id="score">0</span></div>
+    </section>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" width="900" height="540"></canvas>
+
+      <div id="message" class="message">
+        <h2>Harpoon Astrolabe</h2>
+        <p>Align the star rings and escape before dawn!</p>
+        <button id="startBtn">START GAME</button>
+      </div>
+    </div>
+
+    <section class="controls">
+      <div>
+        <h3>CONTROLS</h3>
+        <p>WASD / Arrow Keys — Move</p>
+        <p>E — Attach / Release tether</p>
+        <p>1, 2, 3 — Select altitude ring</p>
+        <p>← / → — Rotate selected ring</p>
+        <p>Enter — Lock ring alignment</p>
+        <p>Space — Fire harpoon</p>
+      </div>
+
+      <div>
+        <h3>MISSION</h3>
+        <p>Collect floating star tokens.</p>
+        <p>Attach your tether to the astrolabe.</p>
+        <p>Rotate all rings to the target bearing.</p>
+        <p>Lock all 3 rings to open the sky gate.</p>
+      </div>
+    </section>
+
+    <footer>
+      G1224 • Cloud Dock Navigation • 2D Puzzle Adventure
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
