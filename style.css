@@ -1,0 +1,177 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080d20;
+  color: #eaf5ff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.game-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #80eaff;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #a8b9d8;
+  margin-top: 6px;
+}
+
+.level-box {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  gap: 5px;
+  font-weight: bold;
+}
+
+#level {
+  color: #ffe18a;
+  font-size: 20px;
+}
+
+#difficulty {
+  color: #80eaff;
+}
+
+.hud {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.hud div {
+  background: #151f3b;
+  border: 1px solid #2b416a;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.canvas-wrap {
+  position: relative;
+  border: 2px solid #344d7c;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #090f27;
+  box-shadow: 0 0 30px #1c3c7555;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.message {
+  position: absolute;
+  inset: 0;
+  background: #05091be8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  padding: 20px;
+}
+
+.message h2 {
+  color: #80eaff;
+  font-size: 32px;
+}
+
+.message p {
+  color: #d0def9;
+  max-width: 450px;
+}
+
+button {
+  background: linear-gradient(135deg, #16b9d8, #526cff);
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #36cfff77;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  background: #111a34;
+  border: 1px solid #2b416a;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 18px;
+}
+
+.controls h3 {
+  color: #80eaff;
+  margin-bottom: 12px;
+}
+
+.controls p {
+  color: #b9c9e9;
+  margin: 7px 0;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  color: #65799f;
+  padding: 20px;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 8px;
+  }
+
+  h1 {
+    font-size: 19px;
+  }
+
+  .hud {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .message h2 {
+    font-size: 23px;
+  }
+}
